@@ -586,7 +586,7 @@ const cards=[
  {i:'gym',h:'Krankengymnastik am Gerät',p:'Kraft, Ausdauer und Stabilität gezielt aufbauen, an Geräten und unter Anleitung.',z:'Zulassung'},
  {i:'jaw',h:'Kieferbehandlung (CMD)',p:'Wenn Kiefer, Kopf und Nacken zusammenhängen: Behandlung craniomandibulärer Dysfunktionen.'},
  {i:'back',h:'Rückenschule',p:'Verstehen, wie der Rücken arbeitet, und im Alltag stark und schmerzfrei bleiben.'},
- {i:'spiral',h:'Osteopathie',p:'Ganzheitlich mit den Händen, durch unseren sektoralen Heilpraktiker.'}
+ {i:'spiral',h:'Osteopathie',p:'Ganzheitlich mit den Händen, durch unseren Heilpraktiker.'}
 ];
 $('#cards').innerHTML=cards.map(c=>`<article class="card rv${c.big?' big':''}" data-c="${c.i}"><span class="fit">Passt zu Ihnen</span>${c.z?`<span class="z">${c.z}</span>`:''}<svg viewBox="0 0 64 64">${ic[c.i]}</svg><div><h3>${c.h}</h3><p>${c.p}</p></div></article>`).join('');
 
