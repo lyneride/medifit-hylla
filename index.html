@@ -60,7 +60,7 @@ nav ul a.act{font-weight:600;border-color:var(--or)}
 .mnav{display:none}
 @media(max-width:860px){.mnav{display:flex;position:fixed;top:auto;left:0;right:0;bottom:0;z-index:55;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--line);justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
 .mnav a{display:grid;place-items:center;gap:2px;min-height:48px;min-width:52px;font-size:11.5px;text-decoration:none;color:var(--mute)}
-.mnav a b{font-size:18px;line-height:1;font-weight:400}
+.mnav a b{line-height:0;display:block}
 .mnav a.act{color:var(--blue);font-weight:600}
 body{padding-bottom:74px}#guide{bottom:86px!important}}
 nav.s ul a{color:var(--ink)}
@@ -526,11 +526,11 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:var(--blue)}
 <section id="legal" data-p="impressum datenschutz"><div class="wrap"><div class="doc" id="legaltx"></div></div></section>
 
 <nav class="mnav" aria-label="Seiten">
-  <a href="#start" data-nav="start"><b>⌂</b>Start</a>
-  <a href="#leistungen" data-nav="leistungen"><b>✚</b>Leistungen</a>
-  <a href="#team" data-nav="team"><b>☺</b>Team</a>
-  <a href="#termin" data-nav="termin"><b>◷</b>Termin</a>
-  <a href="#kontakt" data-nav="kontakt"><b>☏</b>Kontakt</a>
+  <a href="#start" data-nav="start"><b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></b>Start</a>
+  <a href="#leistungen" data-nav="leistungen"><b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg></b>Leistungen</a>
+  <a href="#team" data-nav="team"><b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.2 5 2.6 5 5.8"/></svg></b>Team</a>
+  <a href="#termin" data-nav="termin"><b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h3"/></svg></b>Termin</a>
+  <a href="#kontakt" data-nav="kontakt"><b><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4.5 5.5a2 2 0 0 1 2-2z"/></svg></b>Kontakt</a>
 </nav>
 
 <style>
