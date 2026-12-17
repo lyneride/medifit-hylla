@@ -363,15 +363,40 @@ nav.s .aa{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px v
 .quote .st small{display:block;font-size:16px;font-weight:400;color:#dff3fb;margin-top:8px}
 .quote blockquote{margin:0;font-size:clamp(24px,3.4vw,40px);font-weight:600;line-height:1.15}
 .quote cite{display:block;font-style:normal;font-size:15px;font-weight:300;margin-top:14px;color:#dff3fb}
+.p{transition:opacity .35s,transform .35s;display:flex;flex-direction:column}
+.p.dim{opacity:.25;transform:scale(.98)}
+.p .rl{font-weight:600;color:var(--blue)!important}
+.p .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.p .tags span{padding:5px 12px;border-radius:99px;background:var(--bg);font-size:13px;font-weight:400;box-shadow:0 0 0 1px var(--line)}
+.p .tags span.hi{background:var(--or);color:#2a1a00;box-shadow:none}
+.p ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px;font-size:14.5px;color:var(--mute)}
+.p ul li::before{content:"✓ ";color:var(--or);font-weight:800}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.flt button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:400 15px Lexend,sans-serif;cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.fb{margin-top:80px}
+.fbg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.fbx{padding:26px 22px;border-radius:24px;background:var(--ink-blue);color:#fff;cursor:pointer;border:0;text-align:left;font:inherit;transition:transform .3s,background .3s}
+.fbx:hover,.fbx[aria-pressed=true]{background:var(--blue);transform:translateY(-4px)}
+.fbx b{display:block;font-size:20px;font-weight:800;margin-bottom:10px}
+.fbx span{display:block;font-size:14px;color:#a9d6e8;line-height:1.6}
+.fbx:hover span,.fbx[aria-pressed=true] span{color:#e2f5fc}
+@media(max-width:1000px){.fbg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.tm{grid-template-columns:1fr}.quote{grid-template-columns:1fr}}
+@media(max-width:520px){.fbg{grid-template-columns:1fr}}
 </style>
 <section id="s-team" data-p="team">
   <div class="wrap">
     <div class="head rv">
       <h2>Unser Team.</h2>
-      <p>Eine inhabergeführte Praxis: Hier kennt man Ihren Namen – und Ihre Geschichte.</p>
+      <p>Eine inhabergeführte Praxis: Hier kennt man Ihren Namen – und Ihre Geschichte. Wählen Sie einen Fachbereich, um zu sehen, wer dafür zuständig ist.</p>
     </div>
+    <div class="flt" id="flt" role="group" aria-label="Nach Fachbereich filtern"></div>
     <div class="tm" id="tm"></div>
+    <div class="fb">
+      <div class="head rv" style="margin-bottom:0"><h2>Unsere Fachbereiche.</h2><p>Diese Spezialisierungen und Kassenzulassungen bringt das Team gemeinsam mit.</p></div>
+      <div class="fbg" id="fbg"></div>
+    </div>
     <div class="quote rv">
       <div class="st">5,0★<small>bei jameda und px.de</small></div>
       <div><blockquote>„Herr Hylla hat goldene Hände.“</blockquote><cite>Patientenstimme auf jameda.de</cite></div>
@@ -580,8 +605,27 @@ const cards=[
 $('#cards').innerHTML=cards.map(c=>`<article class="card rv${c.big?' big':''}" data-c="${c.i}"><span class="fit">Passt zu Ihnen</span>${c.z?`<span class="z">${c.z}</span>`:''}<svg viewBox="0 0 64 64">${ic[c.i]}</svg><div><h3>${c.h}</h3><p>${c.p}</p></div></article>`).join('');
 
 // team
-const team=[{n:'Wilhelm Hylla',r:'Physiotherapeut',c:'#0b94c6'},{n:'Sven Hylla',r:'Physiotherapeut · Heilpraktiker & Osteopath',c:'#06506e'},{n:'Bettina Hylla',r:'Physiotherapie',c:'#f0a431'}];
-$('#tm').innerHTML=team.map(t=>`<div class="p rv"><div class="av" style="background:${t.c}">${t.n.split(' ').map(x=>x[0]).join('')}</div><div class="t"><h3>${t.n}</h3><p>${t.r}</p></div></div>`).join('');
+// TEAM: weitere Personen einfach als neue Zeile ergänzen. f = Fachbereiche (Namen wie in FB unten), q = Qualifikationen.
+const TEAM=[
+ {n:'Sven Hylla',r:'Inhaber · Physiotherapeut · Heilpraktiker',c:'#06506e',f:['Osteopathie'],q:['Physiotherapeut','Heilpraktiker','Osteopath (Verband der Osteopathen Deutschland)']},
+ {n:'Wilhelm Hylla',r:'Inhaber · Physiotherapeut',c:'#0b94c6',f:[],q:['Physiotherapeut']},
+ {n:'Bettina Hylla',r:'Physiotherapie',c:'#f0a431',f:[],q:['Physiotherapie']}
+];
+const FB=[
+ {k:'Orthopädie',t:'Manuelle Therapie · KG am Gerät · Rückenschule · Kieferbehandlung (CMD)'},
+ {k:'Neurologie',t:'Bobath für Erwachsene · PNF'},
+ {k:'Pädiatrie',t:'Bobath für Kinder'},
+ {k:'Lymphologie',t:'Manuelle Lymphdrainage'},
+ {k:'Osteopathie',t:'Ganzheitliche Behandlung mit den Händen'}
+];
+let fsel='Alle';
+function drawTeam(){$('#tm').innerHTML=TEAM.map(t=>{const hit=fsel==='Alle'||t.f.includes(fsel);
+ return `<div class="p rv in${hit?'':' dim'}"><div class="av" style="background:${t.c}">${t.n.split(' ').map(x=>x[0]).join('')}</div><div class="t"><h3>${t.n}</h3><p class="rl">${t.r}</p>${t.f.length?`<div class="tags">${t.f.map(f=>`<span class="${f===fsel?'hi':''}">${f}</span>`).join('')}</div>`:''}<ul>${t.q.map(q=>`<li>${q}</li>`).join('')}</ul></div></div>`}).join('');
+ document.querySelectorAll('#flt button,.fbx').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===fsel))}
+$('#flt').innerHTML=['Alle',...FB.map(f=>f.k)].map(k=>`<button type="button" data-f="${k}">${k}</button>`).join('');
+$('#fbg').innerHTML=FB.map(f=>`<button type="button" class="fbx" data-f="${f.k}"><b>${f.k}</b><span>${f.t}</span></button>`).join('');
+document.querySelector('#s-team').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;fsel=fsel===b.dataset.f&&b.classList.contains('fbx')?'Alle':b.dataset.f;drawTeam();if(b.classList.contains('fbx'))$('#flt').scrollIntoView({behavior:'smooth',block:'center'})});
+drawTeam();
 
 // spine
 const sp=$('#spine');const V=[];const N=19;
@@ -743,7 +787,7 @@ const PG={
  leistungen:{t:'Leistungen',s:'Acht Therapien unter einem Dach – sechs davon mit Kassen-Spezialzulassung.'},
  rezept:{t:'Rezept-Check',s:'Was steht da eigentlich auf meiner Verordnung? Hier wird es verständlich.'},
  osteopathie:{t:'Osteopathie',s:'Ganzheitliche Behandlung mit den Händen – bei Sven Hylla, Heilpraktiker.'},
- team:{t:'Team',s:'Die Menschen und Hände hinter MediFit Hylla.'},
+ team:{t:'Team',s:'Die Menschen und Hände hinter MediFit Hylla – und ihre Fachbereiche.'},
  kontakt:{t:'Kontakt',s:'Hagener Straße 21 in Wilnsdorf – mit Parkplatz und barrierefreiem Zugang.'},
  termin:{t:'Termin anfragen',s:'In drei kurzen Schritten. Ihre Anfrage kommt direkt per E-Mail bei uns an.'},
  impressum:{t:'Impressum',s:'Angaben gemäß § 5 DDG.'},
