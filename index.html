@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediFit Hylla – Physiotherapie & Osteopathie in Wilnsdorf</title>
+<meta name="claude:search" content="Mehrseitige Webseite einer Praxis für Physiotherapie und Osteopathie in Wilnsdorf mit Leistungen, Rezept-Check, Team, Kontakt, Online-Terminanfrage, Impressum und Datenschutz. Besucher wählen ihre Altersgruppe, nutzen eine Lesehilfe und senden eine Terminanfrage. Kräftiges Blau mit orangem Schwung, Hand und Fuß aus dem Logo als Wegweiser.">
+<link rel="icon" href="logo.png">
+<meta name="description" content="MediFit Hylla GbR in Wilnsdorf: Physiotherapie, Manuelle Therapie, Lymphdrainage, Bobath für Erwachsene und Kinder, PNF, KG am Gerät, CMD und Osteopathie. Termin online anfragen.">
+<meta property="og:title" content="MediFit Hylla – Physiotherapie & Osteopathie in Wilnsdorf">
+<meta property="og:description" content="Physiotherapie, Neurologie, Kinderbehandlung und Osteopathie unter einem Dach. Hagener Straße 21, 57234 Wilnsdorf.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#0b94c6">
+<meta name="robots" content="noindex">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Physiotherapy","name":"MediFit Hylla GbR","url":"https://www.medifit-hylla.de/","logo":"https://www.medifit-hylla.de/logo.png","telephone":"+49 2739 477550","faxNumber":"+49 2739 477551","email":"info@medifit-hylla.de","address":{"@type":"PostalAddress","streetAddress":"Hagener Straße 21","postalCode":"57234","addressLocality":"Wilnsdorf","addressCountry":"DE"},"geo":{"@type":"GeoCoordinates","latitude":50.81797,"longitude":8.10639},"medicalSpecialty":["Physiotherapy","Neurologic","Pediatric"],"availableService":["Krankengymnastik","Manuelle Therapie","Manuelle Lymphdrainage","Bobath","PNF","Krankengymnastik am Gerät","CMD-Behandlung","Rückenschule","Osteopathie"]}</script>
+<style>
+@font-face{font-family:Lexend;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/lexend-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Lexend;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lexend-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Lexend;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/lexend-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Lexend;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/lexend-latin-800-normal.woff2) format("woff2")}
+</style>
+<style>
+:root{color-scheme:light dark;--blue:#0b94c6;--deep:#06506e;--ink-blue:#05374d;--or:#f0a431;--or2:#f7c66f;--bg:light-dark(#ffffff,#04202d);--soft:light-dark(#eef8fc,#072d3e);--ink:light-dark(#0c2531,#e9f5fa);--mute:light-dark(#4b6470,#9cc0cf);--line:light-dark(#d4e9f2,#12465d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip;font-weight:300}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,5.4vw,56px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px Lexend,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.btn.or{background:var(--or);color:#2a1a00;box-shadow:0 10px 30px -10px #f0a431}
+.btn.ghost{background:#ffffff1f;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+html.easy{--mute:light-dark(#22343c,#d6ecf5)}
+html.easy *,html.easy *::before,html.easy *::after{animation:none!important;transition:none!important}
+html.easy .rv{opacity:1;transform:none}
+html.easy #trail{display:none}
+html.fs1 body{zoom:1.12}html.fs2 body{zoom:1.25}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+nav.s{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+nav .lg{height:46px;display:block}
+nav .lg img{height:100%;width:auto}
+nav .lg .w{display:block}nav .lg .c{display:none}
+nav.s .lg .w{display:none}nav.s .lg .c{display:block}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:400;color:#fff;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+nav ul a.act{font-weight:600;border-color:var(--or)}
+[data-p][hidden]{display:none!important}
+.mnav{display:none}
+@media(max-width:860px){.mnav{display:flex;position:fixed;top:auto;left:0;right:0;bottom:0;z-index:55;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--line);justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.mnav a{display:grid;place-items:center;gap:2px;min-height:48px;min-width:56px;font-size:11.5px;text-decoration:none;color:var(--mute)}
+.mnav a b{font-size:18px;line-height:1;font-weight:400}
+.mnav a.act{color:var(--blue);font-weight:600}
+body{padding-bottom:74px}#guide{bottom:86px!important}}
+nav.s ul a{color:var(--ink)}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.nr{display:flex;gap:10px;align-items:center}
+.aa{min-height:44px;min-width:44px;padding:0 16px;border-radius:99px;border:0;background:#ffffff26;color:#fff;font:800 16px Lexend,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1.5px #ffffff70}
+.aa span{font-weight:400;font-size:14px}
+nav.s .aa{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+@media(max-width:600px){.aa span{display:none}nav .btn.or{padding:0 14px;font-size:14px}}
+#a11y{position:absolute;right:clamp(16px,4vw,40px);top:78px;width:min(330px,calc(100vw - 32px));background:var(--bg);color:var(--ink);border-radius:24px;padding:22px;box-shadow:0 30px 70px -20px #05374d90,0 0 0 1px var(--line);display:grid;gap:16px}
+#a11y[hidden]{display:none}
+.ah{font-weight:800;font-size:20px}
+.ag{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.seg{display:flex;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1.5px var(--line)}
+.seg button{min-width:48px;min-height:48px;border:0;background:var(--soft);color:var(--ink);font:800 15px Lexend,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.sw{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:16px;color:var(--ink)}
+.sw input{width:26px;height:26px;accent-color:var(--blue);flex:none;margin-top:2px}
+.sw small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:860px){nav ul{display:none}}
+</style>
+<nav id="nav">
+  <div class="wrap">
+    <a class="lg" href="#start" aria-label="MediFit Hylla Startseite"><img class="w" src="logo-white.png" alt="MediFit Hylla GbR"><img class="c" src="logo.png" alt="MediFit Hylla GbR"></a>
+    <ul>
+      <li><a href="#start" data-nav="start">Start</a></li>
+      <li><a href="#leistungen" data-nav="leistungen">Leistungen</a></li>
+      <li><a href="#rezept" data-nav="rezept">Rezept-Check</a></li>
+      <li><a href="#osteopathie" data-nav="osteopathie">Osteopathie</a></li>
+      <li><a href="#team" data-nav="team">Team</a></li>
+      <li><a href="#kontakt" data-nav="kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nr">
+      <button class="aa" id="aa" type="button" aria-expanded="false" aria-controls="a11y">Aa<span> Lesehilfe</span></button>
+      <a class="btn or" href="#termin">Termin anfragen</a>
+    </div>
+  </div>
+  <div id="a11y" hidden>
+    <div class="ah">Lesehilfe</div>
+    <div class="ag"><span>Schriftgröße</span><div class="seg" id="fsz"><button type="button" data-f="0">A</button><button type="button" data-f="1" style="font-size:19px">A</button><button type="button" data-f="2" style="font-size:23px">A</button></div></div>
+    <label class="sw"><input type="checkbox" id="easy"> <span>Einfach-Modus<small>Ruhig, ohne Animationen, stärkerer Kontrast</small></span></label>
+    <button type="button" class="btn or" id="speak" style="width:100%;justify-content:center">🔊 Diesen Abschnitt vorlesen</button>
+  </div>
+</nav>
+
+<style>
+#ph{position:relative;background:radial-gradient(120% 120% at 85% 0%,#16b3e6 0%,var(--blue) 40%,var(--deep) 100%);color:#fff;padding:150px 0 110px;overflow:hidden}
+#ph .bc{font-size:14px;color:#cdebf7;margin-bottom:14px}
+#ph .bc a{text-decoration:none}
+#ph h1{font-size:clamp(44px,7.5vw,92px);line-height:.98}
+#ph p{font-size:clamp(17px,1.6vw,20px);color:#dff3fb;max-width:36em;margin:18px 0 0}
+#ph svg{position:absolute;left:-5%;bottom:-2px;width:110%;height:90px}
+#ph .ft{position:absolute;right:clamp(16px,6vw,90px);top:110px;width:clamp(90px,14vw,170px);opacity:.9;rotate:12deg;filter:drop-shadow(0 20px 30px #05374d60)}
+@media(max-width:600px){#ph{padding:120px 0 90px}#ph .ft{display:none}}
+</style>
+<header id="ph" data-p="leistungen rezept osteopathie team kontakt termin impressum datenschutz">
+  <img class="ft" id="phi" src="hand.png" alt="">
+  <div class="wrap">
+    <div class="bc"><a href="#start">Start</a> › <span id="phb"></span></div>
+    <h1 id="pht"></h1>
+    <p id="phs"></p>
+  </div>
+  <svg viewBox="0 0 1600 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 L0 60 C 500 100 1100 80 1600 10 L1600 90Z" fill="var(--bg)"/><path d="M-20 50 C 500 95 1100 75 1620 0" fill="none" stroke="#f0a431" stroke-width="9" stroke-linecap="round"/></svg>
+</header>
+
+<style>
+#top{position:relative;min-height:100svh;background:radial-gradient(120% 90% at 80% 20%,#16b3e6 0%,var(--blue) 35%,var(--deep) 75%,var(--ink-blue) 100%);color:#fff;overflow:hidden;display:flex;align-items:center;padding:110px 0 120px}
+#top .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;width:100%}
+#top .tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;padding:8px 16px;border-radius:999px;background:#ffffff1a;box-shadow:inset 0 0 0 1px #ffffff40;margin-bottom:26px}
+#top .tag i{width:8px;height:8px;border-radius:50%;background:var(--or);box-shadow:0 0 0 0 #f0a431;animation:pulse 2s infinite}
+#top .tag.open i{background:#3ddc84;box-shadow:0 0 0 0 #3ddc84}#top .tag.closed i{background:#ff7a6b;animation:none}
+#top .tag b{font-weight:600}
+@keyframes pulse{70%{box-shadow:0 0 0 12px #f0a43100}100%{box-shadow:0 0 0 0 #f0a43100}}
+#top h1{font-size:clamp(46px,8.4vw,108px);line-height:.95}
+#top h1 span{display:block;overflow:hidden}
+#top h1 span b{display:block;font-weight:800;transform:translateY(110%);animation:up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+#top h1 span:nth-child(2) b{animation-delay:.12s;color:var(--or)}
+#top h1 span:nth-child(3) b{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+#top p.lead{font-size:clamp(17px,1.6vw,20px);max-width:33em;margin:28px 0 36px;color:#dff3fb}
+#top .cta{display:flex;gap:14px;flex-wrap:wrap}
+#spine{width:100%;height:auto;max-height:78vh;overflow:visible}
+#swoosh{position:absolute;left:-10%;right:-10%;bottom:-2px;width:120%;height:220px;z-index:1;pointer-events:none}
+#swoosh path.o{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 2.4s .4s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0}
+.scrollhint{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:3;font-size:12px;color:#ffffffb0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollhint i{width:2px;height:34px;background:linear-gradient(#fff,transparent);animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.aud{margin:0 0 30px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:14px;color:#cdebf7}
+#aud{display:flex;flex-wrap:wrap;gap:8px;padding:5px;border-radius:99px;background:#00000026}
+#aud button{min-height:44px;padding:0 18px;border-radius:99px;border:0;background:transparent;color:#fff;font:600 15px Lexend,sans-serif;cursor:pointer;transition:background .3s,color .3s}
+#aud button[aria-pressed=true]{background:#fff;color:var(--ink-blue)}
+@media(max-width:600px){#aud{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;width:100%}}
+#top h1.swap span b{animation:none;transform:translateY(110%)}
+.card.hl{box-shadow:0 0 0 3px var(--or),0 30px 60px -30px #f0a431}
+.card .fit{position:absolute;left:30px;top:-1px;font-size:12px;font-weight:600;padding:5px 12px;border-radius:0 0 10px 10px;background:var(--or);color:#2a1a00;display:none}
+.card.hl .fit{display:block}
+@media(max-width:860px){#top .wrap{grid-template-columns:1fr}#spine{max-height:46vh;order:-1;margin-top:10px}.scrollhint{display:none}}
+</style>
+<header id="top" data-p="start">
+  <div class="orb" style="width:420px;height:420px;background:#f0a431;right:-120px;top:-80px;opacity:.2"></div>
+  <div class="orb" style="width:520px;height:520px;background:#16c0f5;left:-200px;bottom:-160px;opacity:.2"></div>
+  <div class="wrap">
+    <div>
+      <div class="tag" id="live"><i></i> <span>Physiotherapie & Osteopathie in Wilnsdorf</span></div>
+      <h1 id="h1"><span><b>Bewegung.</b></span><span><b>Ist unser</b></span><span><b>Handwerk.</b></span></h1>
+      <p class="lead" id="lead">Mit Händen behandeln, mit Füßen wieder fest im Leben stehen. Bei MediFit Hylla verbinden wir Physiotherapie, Neurologie, Kinderbehandlung und Osteopathie unter einem Dach – an der Hagener Straße 21.</p>
+      <div class="aud" role="group" aria-label="Für wen ist die Seite?"><span>Ich suche Therapie für:</span><div id="aud"></div></div>
+      <div class="cta">
+        <a class="btn or" href="#termin">Termin anfragen →</a>
+        <a class="btn ghost" href="#leistungen">Leistungen ansehen</a>
+      </div>
+    </div>
+    <svg id="spine" viewBox="0 0 400 560" aria-label="Animierte Wirbelsäule"></svg>
+  </div>
+  <svg id="swoosh" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220 L0 150 C 420 230 1000 210 1600 60 L1600 220 Z" fill="var(--bg)"/>
+    <path class="o" d="M-20 120 C 420 220 1000 200 1620 30" fill="none" stroke="#f0a431" stroke-width="16" stroke-linecap="round"/>
+  </svg>
+  <div class="scrollhint">scrollen<i></i></div>
+</header>
+
+
+<style>
+#s-leistungen{padding:clamp(60px,8vw,110px) 0 90px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.head p{max-width:30em;color:var(--mute);margin:0;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;padding:34px 30px 30px;border-radius:28px;background:var(--soft);overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .4s,color .4s;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+.card:hover{transform:translateY(-4px);background:var(--blue);color:#fff}
+.card:hover p{color:#e2f5fc}
+.card svg{width:58px;height:58px;stroke:var(--blue);stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s,transform .6s}
+.card:hover svg{stroke:var(--or)}
+.card h3{font-size:24px;margin:26px 0 10px}
+.card p{margin:0;color:var(--mute);font-size:15.5px;transition:color .4s}
+.card .z{position:absolute;right:20px;top:18px;font-size:12px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--or);color:#2a1a00}
+.card.big{grid-column:span 2;background:var(--ink-blue);color:#fff}
+.card.big p{color:#a9d6e8}
+.card.big svg{stroke:var(--or)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.card.big{grid-column:auto}}
+</style>
+<section id="s-leistungen" data-p="leistungen">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Was wir für Sie tun.</h2>
+      <p>Von der klassischen Krankengymnastik bis zu Spezialverfahren mit eigener Kassenzulassung – abgestimmt auf Ihr Rezept und Ihr Ziel.</p>
+    </div>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<style>
+#home{padding:clamp(80px,11vw,140px) 0 40px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;padding:30px 28px;border-radius:28px;background:var(--soft);text-decoration:none;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s,color .35s}
+.tile:hover{transform:translateY(-4px);background:var(--blue);color:#fff}
+.tile:hover p{color:#e2f5fc}
+.tile h3{font-size:24px}
+.tile p{margin:8px 0 0;color:var(--mute);font-size:15.5px;transition:color .35s}
+.tile .ar{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--blue);font-size:22px;font-weight:600}
+.tile.o{background:var(--or);color:#2a1a00}.tile.o p{color:#5a3b00}.tile.o:hover{background:var(--ink-blue);color:#fff}.tile.o:hover p{color:#a9d6e8}
+@media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tiles{grid-template-columns:1fr}.tile{min-height:180px}}
+#cta{padding:clamp(70px,9vw,120px) 0}
+#cta .box{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:clamp(30px,5vw,60px);border-radius:36px;background:var(--ink-blue);color:#fff;position:relative;overflow:hidden}
+#cta .box p{color:#a9d6e8;margin:12px 0 0;font-size:17px}
+#cta .box img{position:absolute;right:-30px;bottom:-40px;width:200px;opacity:.12;rotate:-15deg}
+@media(max-width:760px){#cta .box{grid-template-columns:1fr}}
+</style>
+<section id="home" data-p="start">
+  <div class="wrap">
+    <div class="head rv"><h2>Wie können wir helfen?</h2><p>Physiotherapie, Neurologie, Kinderbehandlung und Osteopathie – alles in einer Praxis in Wilnsdorf.</p></div>
+    <div class="tiles">
+      <a class="tile rv" href="#leistungen"><span class="ar">→</span><div><h3>Leistungen</h3><p>Acht Therapien, sechs davon mit Kassen-Spezialzulassung.</p></div></a>
+      <a class="tile rv" href="#rezept"><span class="ar">→</span><div><h3>Rezept-Check</h3><p>Kürzel eintippen und verstehen, was auf dem Rezept steht.</p></div></a>
+      <a class="tile rv" href="#osteopathie"><span class="ar">→</span><div><h3>Osteopathie</h3><p>Ganzheitlich mit den Händen – durch unseren Heilpraktiker.</p></div></a>
+      <a class="tile o rv" href="#termin"><span class="ar">→</span><div><h3>Termin anfragen</h3><p>Online in einer Minute. Wir melden uns bei Ihnen.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<style>
+#stats{background:var(--or);color:#2a1a00;padding:clamp(60px,8vw,100px) 0;position:relative;overflow:hidden}
+#stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+#stats b{display:block;font-size:clamp(50px,7vw,96px);font-weight:800;line-height:1}
+#stats span{font-size:16px;font-weight:400}
+@media(max-width:760px){#stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="stats" data-p="start">
+  <div class="wrap">
+    <div class="rv"><b data-n="6">0</b><span>Kassen-Zulassungen für Spezialtherapien</span></div>
+    <div class="rv"><b data-n="3">0</b><span>Schwerpunkte: Orthopädie, Neurologie, Pädiatrie</span></div>
+    <div class="rv"><b data-n="5" data-d="1">0</b><span>von 5 Sternen bei jameda und px.de</span></div>
+    <div class="rv"><b data-n="1">0</b><span>Praxis – Physio und Osteopathie unter einem Dach</span></div>
+  </div>
+</section>
+
+<section id="cta" data-p="start">
+  <div class="wrap">
+    <div class="box rv">
+      <img src="foot.png" alt="">
+      <div><h2>Bereit für den ersten Schritt?</h2><p>Schicken Sie uns Ihre Terminanfrage – mit Rezept oder ohne. Wir rufen Sie zurück.</p></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn or" href="#termin">Termin anfragen →</a><a class="btn ghost" href="tel:02739477550">02739 477550</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#s-rezept{padding:clamp(80px,11vw,150px) 0;position:relative;overflow:hidden}
+.rz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:start}
+.paper{position:relative;border-radius:22px;padding:clamp(24px,4vw,40px);background:light-dark(#fff8ee,#0b3346);box-shadow:0 40px 80px -50px #f0a431,inset 0 0 0 1.5px light-dark(#f6dcb3,#1b5a76);transform:rotate(-1.2deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.paper:focus-within{transform:rotate(0) scale(1.01)}
+.paper .hd{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);border-bottom:1.5px dashed light-dark(#f0c98a,#1b5a76);padding-bottom:12px;margin-bottom:18px}
+.paper label{font-size:14px}
+#rzin{font:800 clamp(26px,4vw,40px) Lexend,sans-serif;letter-spacing:.02em;background:transparent;border:0;border-bottom:3px solid var(--or);border-radius:0;padding:8px 2px;color:var(--ink)}
+#rzin:focus{outline:none;border-color:var(--blue)}
+#rzin::placeholder{color:light-dark(#e2c79c,#2b6b88)}
+.rzc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.rzc button{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Lexend,sans-serif;cursor:pointer}
+.rzc button:hover{border-color:var(--or)}
+#rzout{margin-top:22px;min-height:170px}
+#rzout .res{animation:pop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+#rzout h3{font-size:clamp(24px,3vw,32px);color:var(--blue)}
+#rzout p{color:var(--mute);margin:10px 0 16px}
+.dur{display:flex;align-items:center;gap:14px;font-weight:600}
+.dur .bar{flex:1;height:12px;border-radius:99px;background:var(--soft);overflow:hidden}
+.dur .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--or));border-radius:99px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.facts{display:grid;gap:14px}
+.fact{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:22px 24px;border-radius:24px;background:var(--soft)}
+.fact b{font-size:clamp(40px,5vw,60px);font-weight:800;line-height:1;color:var(--blue);min-width:2.2em}
+.fact:nth-child(2) b{color:var(--or)}
+.fact h3{font-size:19px}.fact p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.rz{grid-template-columns:1fr}}
+</style>
+<section id="s-rezept" data-p="rezept">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Rezept-Check.</h2>
+      <p>Kryptisches Kürzel auf der Verordnung? Tippen Sie es ein – wir übersetzen.</p>
+    </div>
+    <div class="rz">
+      <div class="paper rv">
+        <div class="hd"><span>Heilmittelverordnung</span><span>Feld „Heilmittel“</span></div>
+        <label for="rzin">Was steht auf Ihrem Rezept?</label>
+        <input id="rzin" autocomplete="off" spellcheck="false" placeholder="z. B. KG-ZNS">
+        <div class="rzc" id="rzc"></div>
+        <div id="rzout" aria-live="polite"></div>
+      </div>
+      <div class="facts">
+        <div class="fact rv"><b>28</b><div><h3>Tage bis zum Start</h3><p>Innerhalb von 28 Tagen nach Ausstellung muss die Behandlung beginnen – bei dringendem Bedarf innerhalb von 14 Tagen.</p></div></div>
+        <div class="fact rv"><b>14</b><div><h3>Tage Pause, maximal</h3><p>Längere Unterbrechungen zwischen zwei Terminen sind nur mit Begründung möglich.</p></div></div>
+        <div class="fact rv"><b>10 %</b><div><h3>Zuzahlung</h3><p>Gesetzlich Versicherte zahlen 10 € je Verordnung plus 10 % der Behandlungskosten. Kinder und Jugendliche unter 18 sind befreit.</p></div></div>
+        <p class="note">Richtwerte nach der Heilmittel-Richtlinie, ohne Gewähr. Im Zweifel erklären wir es Ihnen am Telefon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#osteo{background:var(--ink-blue);color:#fff;padding:clamp(80px,11vw,150px) 0;position:relative;overflow:hidden}
+#osteo .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center;position:relative;z-index:1}
+#osteo h2 em{font-style:normal;color:var(--or)}
+#osteo p{color:#b7dcec;font-size:17px}
+#osteo ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+#osteo li{display:flex;gap:14px;align-items:center;padding:16px 20px;border-radius:18px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff1c}
+#osteo li b{color:var(--or);font-size:20px}
+#hands{width:100%;aspect-ratio:1;max-width:520px;justify-self:center}
+#hands circle{fill:none;stroke:#16b3e6;transform-origin:250px 250px}
+@media(max-width:860px){#osteo .wrap{grid-template-columns:1fr}}
+</style>
+<section id="osteo" data-p="osteopathie">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Osteopathie.<br><em>Den ganzen Menschen</em> im Blick.</h2>
+      <p style="margin-top:24px">Osteopathie sucht nicht nur dort, wo es schmerzt, sondern dort, wo die Ursache sitzt. Bei uns behandelt Sven Hylla als Heilpraktiker – gelistet in der Therapeutenliste des Verbands der Osteopathen Deutschland (VOD).</p>
+      <ul>
+        <li><b>✓</b> Behandlung ausschließlich mit den Händen</li>
+        <li><b>✓</b> Gelistet beim VOD e.V.</li>
+        <li><b>✓</b> Viele Krankenkassen bezuschussen Osteopathie – fragen Sie Ihre Kasse</li>
+      </ul>
+    </div>
+    <svg id="hands" viewBox="0 0 500 500" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<style>
+#s-team{padding:clamp(80px,11vw,150px) 0}
+.tm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.p{border-radius:28px;overflow:hidden;background:var(--soft)}
+.p .av{aspect-ratio:4/3;display:grid;place-items:center;font-size:clamp(60px,8vw,96px);font-weight:800;color:#fff;position:relative;overflow:hidden}
+.p .av::after{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;border-radius:50%;border-top:10px solid var(--or)}
+.p div.t{padding:22px 26px 28px}
+.p h3{font-size:22px}
+.p p{margin:4px 0 0;color:var(--mute)}
+.quote{margin-top:60px;display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,50px);align-items:center;padding:clamp(28px,5vw,56px);border-radius:36px;background:var(--blue);color:#fff}
+.quote .st{font-size:clamp(60px,9vw,110px);font-weight:800;line-height:1}
+.quote .st small{display:block;font-size:16px;font-weight:400;color:#dff3fb;margin-top:8px}
+.quote blockquote{margin:0;font-size:clamp(24px,3.4vw,40px);font-weight:600;line-height:1.15}
+.quote cite{display:block;font-style:normal;font-size:15px;font-weight:300;margin-top:14px;color:#dff3fb}
+@media(max-width:860px){.tm{grid-template-columns:1fr}.quote{grid-template-columns:1fr}}
+</style>
+<section id="s-team" data-p="team">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Unser Team.</h2>
+      <p>Eine inhabergeführte Praxis: Hier kennt man Ihren Namen – und Ihre Geschichte.</p>
+    </div>
+    <div class="tm" id="tm"></div>
+    <div class="quote rv">
+      <div class="st">5,0★<small>bei jameda und px.de</small></div>
+      <div><blockquote>„Herr Hylla hat goldene Hände.“</blockquote><cite>Patientenstimme auf jameda.de</cite></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#s-kontakt{background:var(--soft);padding:clamp(60px,8vw,110px) 0 0}
+.kt{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.kb{border-radius:32px;padding:clamp(28px,4vw,48px);background:var(--bg)}
+.kb h2{margin-bottom:26px}
+.row{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line)}
+.row .k{width:92px;flex:none;color:var(--mute);font-size:14px;padding-top:3px}
+.row .v{font-size:19px;font-weight:600}
+.row .v a{text-decoration:none;color:var(--blue)}
+.feat{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.feat span{padding:8px 14px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:400}
+form{display:grid;gap:14px}
+label{font-size:14px;color:var(--mute);display:grid;gap:6px}
+input,textarea,select{font:400 16px Lexend,sans-serif;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--soft);color:var(--ink);width:100%}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--blue)}
+#ok{display:none;padding:18px;border-radius:16px;background:#f0a43126;font-weight:400}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:16px;font-weight:400}
+.hrs .td{color:var(--blue);font-weight:600}
+.hrs .now::after{content:" ●";color:#3ddc84}
+#map{height:clamp(240px,34vw,380px);margin-top:24px;border-radius:32px 32px 0 0;background:var(--ink-blue);position:relative;overflow:hidden}
+#map svg{width:100%;height:100%}
+@media(max-width:860px){.kt{grid-template-columns:1fr}}
+</style>
+<section id="s-kontakt" data-p="kontakt">
+  <div class="wrap">
+    <div class="kt">
+      <div class="kb rv">
+        <h2>Kommen Sie vorbei.</h2>
+        <div class="row"><span class="k">Adresse</span><span class="v">Hagener Straße 21<br>57234 Wilnsdorf</span></div>
+        <div class="row"><span class="k">Telefon</span><span class="v"><a href="tel:02739477550">02739 477550</a></span></div>
+        <div class="row"><span class="k">Fax</span><span class="v">02739 477551</span></div>
+        <div class="row"><span class="k">E-Mail</span><span class="v"><a href="mailto:info@medifit-hylla.de">info@medifit-hylla.de</a></span></div>
+        <div class="row"><span class="k">Zeiten</span><div class="v" style="flex:1"><div id="hours"></div></div></div>
+        <div class="feat"><span>🅿 Parkplatz an der Praxis</span><span>♿ Barrierefreier Zugang</span><span>Gesetzlich & privat</span></div>
+      </div>
+      <div class="kb rv" style="background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:30px">
+        <div><h2>Lieber online?</h2><p style="color:#dff3fb;font-size:17px;margin:0">Füllen Sie unsere Terminanfrage aus – das dauert etwa eine Minute. Die Anfrage kommt direkt bei uns in der Praxis an, und wir melden uns bei Ihnen.</p></div>
+        <img src="hand.png" alt="" style="width:120px;align-self:flex-end;rotate:-10deg">
+        <a class="btn or" href="#termin" style="align-self:flex-start">Zur Terminanfrage →</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div id="map" aria-label="Lageskizze Wilnsdorf"></div></div>
+</section>
+
+<style>
+#s-termin{padding:clamp(50px,7vw,90px) 0 clamp(80px,10vw,130px)}
+.tg{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,50px);align-items:start}
+.fbox{border-radius:32px;padding:clamp(24px,4vw,44px);background:var(--soft)}
+.fbox fieldset{border:0;padding:0;margin:0 0 26px;display:grid;gap:14px}
+.fbox legend{font-weight:800;font-size:20px;margin-bottom:14px;display:flex;gap:12px;align-items:center}
+.fbox legend i{font-style:normal;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fbox input,.fbox textarea,.fbox select{background:var(--bg)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{display:block;cursor:pointer}
+.pills input{position:absolute;opacity:0;width:1px;height:1px}
+.pills span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:var(--bg);border:1.5px solid var(--line);color:var(--ink);font-size:15px;transition:all .2s}
+.pills input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.pills input:focus-visible+span{outline:3px solid var(--or);outline-offset:2px}
+.cons{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mute)}
+.cons input{width:24px;height:24px;flex:none;accent-color:var(--blue);margin-top:2px}
+.hp{position:absolute;left:-9999px}
+.side{display:grid;gap:16px;position:sticky;top:100px}
+.sc{border-radius:28px;padding:28px;background:var(--ink-blue);color:#fff}
+.sc h3{font-size:22px;margin-bottom:12px}
+.sc ol{margin:0;padding-left:20px;color:#a9d6e8;display:grid;gap:8px}
+.sc a{color:var(--or);font-weight:600;text-decoration:none}
+#done{display:none;border-radius:32px;padding:clamp(28px,4vw,48px);background:var(--soft)}
+#done h2{color:var(--blue)}
+.mail{margin-top:22px;border-radius:20px;background:var(--bg);box-shadow:0 0 0 1px var(--line);overflow:hidden;font-size:15px}
+.mail .mh{padding:14px 18px;background:light-dark(#f4f9fb,#062c3c);border-bottom:1px solid var(--line);color:var(--mute);display:grid;gap:3px}
+.mail .mh b{color:var(--ink)}
+.mail pre{margin:0;padding:18px;font:400 15px/1.6 Lexend,sans-serif;white-space:pre-wrap;color:var(--ink)}
+.err{color:#d6453a;font-size:14px;min-height:1em}
+@media(max-width:900px){.tg{grid-template-columns:1fr}.side{position:static}.two{grid-template-columns:1fr}}
+</style>
+<section id="s-termin" data-p="termin">
+  <div class="wrap tg">
+    <div>
+      <form id="f" class="fbox" novalidate>
+        <fieldset>
+          <legend><i>1</i>Worum geht es?</legend>
+          <label>Behandlung<select id="fs" name="behandlung"><option>Krankengymnastik</option><option>Manuelle Therapie</option><option>Manuelle Lymphdrainage</option><option>Bobath / PNF (Neurologie)</option><option>Bobath für Kinder</option><option>Krankengymnastik am Gerät</option><option>Kieferbehandlung (CMD)</option><option>Rückenschule</option><option>Osteopathie</option><option>Weiß ich noch nicht</option></select></label>
+          <div><label style="margin-bottom:8px">Liegt ein Rezept vor?</label><div class="pills"><label><input type="radio" name="rezept" value="Ja" checked><span>Ja</span></label><label><input type="radio" name="rezept" value="Kommt noch"><span>Kommt noch</span></label><label><input type="radio" name="rezept" value="Nein, Selbstzahler"><span>Nein, Selbstzahler</span></label></div></div>
+          <div><label style="margin-bottom:8px">Versicherung</label><div class="pills"><label><input type="radio" name="vers" value="Gesetzlich" checked><span>Gesetzlich</span></label><label><input type="radio" name="vers" value="Privat"><span>Privat</span></label><label><input type="radio" name="vers" value="Beihilfe"><span>Beihilfe</span></label></div></div>
+        </fieldset>
+        <fieldset>
+          <legend><i>2</i>Wann passt es Ihnen?</legend>
+          <div class="pills" id="days"></div>
+          <div class="pills"><label><input type="radio" name="zeit" value="Vormittags"><span>Vormittags</span></label><label><input type="radio" name="zeit" value="Nachmittags"><span>Nachmittags</span></label><label><input type="radio" name="zeit" value="Egal" checked><span>Egal</span></label></div>
+        </fieldset>
+        <fieldset>
+          <legend><i>3</i>Ihre Kontaktdaten</legend>
+          <div class="two"><label>Name *<input id="fn" name="name" required autocomplete="name"></label><label>Telefon *<input id="ft" name="telefon" type="tel" required autocomplete="tel"></label></div>
+          <label>E-Mail *<input id="fe" name="email" type="email" required autocomplete="email"></label>
+          <label>Nachricht (optional)<textarea id="fm" name="nachricht" rows="3" placeholder="Zum Beispiel: Ich bin nach einer Knie-OP und kann nur nachmittags."></textarea></label>
+          <input class="hp" id="fhp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="cons"><input type="checkbox" id="fc" required><span>Ich willige ein, dass meine Angaben – auch Angaben zu meiner Gesundheit – zur Bearbeitung meiner Terminanfrage verarbeitet werden. Die Einwilligung kann ich jederzeit widerrufen. Mehr in der <a href="#datenschutz">Datenschutzerklärung</a>. *</span></label>
+        </fieldset>
+        <p class="err" id="ferr" aria-live="polite"></p>
+        <button class="btn or" type="submit" id="fsub" style="font-size:17px;min-height:58px;padding:0 32px">Terminanfrage senden →</button>
+      </form>
+      <div id="done" aria-live="polite"></div>
+    </div>
+    <aside class="side">
+      <div class="sc"><h3>So geht's weiter</h3><ol><li>Ihre Anfrage kommt per E-Mail bei uns in der Praxis an.</li><li>Wir prüfen freie Termine.</li><li>Wir rufen Sie an oder schreiben Ihnen.</li></ol></div>
+      <div class="sc" style="background:var(--or);color:#2a1a00"><h3>Lieber telefonisch?</h3><p style="margin:0;font-size:17px">Rufen Sie uns an: <a href="tel:02739477550" style="color:#2a1a00">02739 477550</a></p></div>
+    </aside>
+  </div>
+</section>
+
+<style>
+#legal{padding:clamp(50px,7vw,90px) 0 clamp(80px,10vw,130px)}
+#legal .doc{max-width:760px}
+#legal h2{font-size:28px;margin:30px 0 10px}
+#legal p{color:var(--mute)}
+.todo{padding:16px 20px;border-radius:16px;background:#f0a43126;color:var(--ink)!important}
+</style>
+<section id="legal" data-p="impressum datenschutz"><div class="wrap"><div class="doc" id="legaltx"></div></div></section>
+
+<nav class="mnav" aria-label="Seiten">
+  <a href="#start" data-nav="start"><b>⌂</b>Start</a>
+  <a href="#leistungen" data-nav="leistungen"><b>✚</b>Leistungen</a>
+  <a href="#termin" data-nav="termin"><b>◷</b>Termin</a>
+  <a href="#kontakt" data-nav="kontakt"><b>☏</b>Kontakt</a>
+</nav>
+
+<style>
+footer{background:var(--ink-blue);color:#a9d6e8;padding:50px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:56px;width:auto}
+footer nav{position:static;display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none;font-size:14px}
+footer small{display:block;width:100%;font-size:13px;margin-top:20px;color:#6fa6bd}
+</style>
+<footer>
+  <div class="wrap">
+    <img src="logo-white.png" alt="MediFit Hylla GbR">
+    <div style="display:flex;gap:22px;flex-wrap:wrap"><a href="#leistungen">Leistungen</a><a href="#rezept">Rezept-Check</a><a href="#osteopathie">Osteopathie</a><a href="#team">Team</a><a href="#kontakt">Kontakt</a><a href="#termin">Termin</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
+    <small>© MediFit Hylla GbR · Physiotherapie & Osteopathie · Hagener Straße 21 · 57234 Wilnsdorf · Entwurf.</small>
+  </div>
+</footer>
+
+<style>
+#trail{position:absolute;left:0;top:0;width:60px;pointer-events:none;z-index:4}
+#trail img{position:absolute;width:20px;opacity:0;transform:scale(.4);transition:opacity .5s,transform .5s cubic-bezier(.2,1.6,.4,1)}
+#trail img.on{opacity:.6;transform:scale(1)}
+#trail img.lf{scale:-1 1}
+@media(max-width:760px){#trail{display:none}}
+#guide{position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60;display:flex;align-items:flex-end;gap:12px;flex-direction:row-reverse}
+#gbtn{width:68px;height:68px;border-radius:50%;border:0;background:#fff;box-shadow:0 14px 34px -10px #05374d80,inset 0 0 0 2px #f0a43155;cursor:pointer;display:grid;place-items:center;flex:none}
+#gbtn img{width:40px;transform-origin:50% 90%}
+#gbtn.wave img{animation:wave 1.2s ease-in-out}
+@keyframes wave{0%,100%{transform:rotate(0)}15%,45%,75%{transform:rotate(-18deg)}30%,60%{transform:rotate(14deg)}}
+#bub{max-width:min(290px,calc(100vw - 110px));background:var(--ink-blue);color:#fff;padding:14px 16px;border-radius:18px 18px 4px 18px;font-size:14.5px;line-height:1.45;box-shadow:0 20px 40px -20px #05374d;transform-origin:100% 100%;transition:opacity .3s,transform .4s cubic-bezier(.2,1.4,.4,1)}
+#bub.hide{opacity:0;transform:scale(.6);pointer-events:none}
+#bub button{margin-top:10px;min-height:36px;padding:0 14px;border-radius:99px;border:0;background:var(--or);color:#2a1a00;font:600 13.5px Lexend,sans-serif;cursor:pointer}
+</style>
+<div id="trail" aria-hidden="true"></div>
+<div id="guide">
+  <button id="gbtn" type="button" aria-label="Wegweiser öffnen"><img src="hand.png" alt=""></button>
+  <div id="bub" class="hide" role="status"><span id="btx"></span><br><button id="bgo" type="button"></button></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s), NS='http://www.w3.org/2000/svg';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// nav
+const nav=$('#nav');addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+
+// marquee
+const words=['Krankengymnastik','Manuelle Therapie','Lymphdrainage','Bobath','PNF','KG am Gerät','Osteopathie','Rückenschule','CMD','Kinder'];
+
+
+// cards
+const ic={
+ hand:'<path d="M20 52V30a4 4 0 0 1 8 0v12M28 40V20a4 4 0 0 1 8 0v20M36 40V22a4 4 0 0 1 8 0v20M44 42V30a4 4 0 0 1 8 0v14c0 10-8 16-17 16h-2c-7 0-11-4-14-9l-7-11a4 4 0 0 1 6-5l4 5"/>',
+ wave:'<path d="M6 32c6-10 12-10 18 0s12 10 18 0 12-10 18 0"/><path d="M6 46c6-10 12-10 18 0s12 10 18 0 12-10 18 0" opacity=".5"/><path d="M6 18c6-10 12-10 18 0s12 10 18 0 12-10 18 0" opacity=".5"/>',
+ brain:'<path d="M32 10c-8 0-12 6-12 10-6 0-10 6-8 12-4 4-2 12 4 14 0 6 6 10 12 8 2 2 4 2 4 2V10z"/><path d="M32 10c8 0 12 6 12 10 6 0 10 6 8 12 4 4 2 12-4 14 0 6-6 10-12 8-2 2-4 2-4 2"/>',
+ kid:'<circle cx="32" cy="16" r="8"/><path d="M32 24v18M20 32l12-4 12 4M24 58l8-16 8 16"/>',
+ gym:'<path d="M8 32h48M14 22v20M50 22v20M6 26v12M58 26v12"/>',
+ spiral:'<path d="M32 32m-4 0a4 4 0 1 1 8 0a8 8 0 1 1-16 0a12 12 0 1 1 24 0a16 16 0 1 1-32 0a20 20 0 1 1 40 0"/>',
+ jaw:'<path d="M12 22c0 20 8 32 20 32s20-12 20-32"/><path d="M20 30h24M24 38h16"/>',
+ back:'<path d="M32 6v52"/><path d="M24 12h16M22 22h20M22 32h20M22 42h20M24 52h16"/>'
+};
+const cards=[
+ {i:'brain',h:'Neurologie: Bobath & PNF',p:'Nach Schlaganfall oder bei neurologischen Erkrankungen lernt das Nervensystem Bewegung neu – Schritt für Schritt.',z:'Zulassung',big:1},
+ {i:'hand',h:'Manuelle Therapie',p:'Gezielte Handgriffe lösen Blockaden an Gelenken und Wirbelsäule und geben Beweglichkeit zurück.',z:'Zulassung'},
+ {i:'wave',h:'Manuelle Lymphdrainage',p:'Sanfte, rhythmische Griffe entstauen Gewebe – etwa nach Operationen oder Verletzungen.',z:'Zulassung'},
+ {i:'kid',h:'Bobath für Kinder',p:'Pädiatrie mit Geduld und Spiel: Wir begleiten Kinder in ihrer motorischen Entwicklung.',z:'Zulassung'},
+ {i:'gym',h:'Krankengymnastik am Gerät',p:'Kraft, Ausdauer und Stabilität gezielt aufbauen – an Geräten und unter Anleitung.',z:'Zulassung'},
+ {i:'jaw',h:'Kieferbehandlung (CMD)',p:'Wenn Kiefer, Kopf und Nacken zusammenhängen: Behandlung craniomandibulärer Dysfunktionen.'},
+ {i:'back',h:'Rückenschule',p:'Verstehen, wie der Rücken arbeitet – und im Alltag stark und schmerzfrei bleiben.'},
+ {i:'spiral',h:'Osteopathie',p:'Ganzheitlich mit den Händen – durch unseren sektoralen Heilpraktiker.'}
+];
+$('#cards').innerHTML=cards.map(c=>`<article class="card rv${c.big?' big':''}" data-c="${c.i}"><span class="fit">Passt zu Ihnen</span>${c.z?`<span class="z">${c.z}</span>`:''}<svg viewBox="0 0 64 64">${ic[c.i]}</svg><div><h3>${c.h}</h3><p>${c.p}</p></div></article>`).join('');
+
+// team
+const team=[{n:'Wilhelm Hylla',r:'Physiotherapeut',c:'#0b94c6'},{n:'Sven Hylla',r:'Physiotherapeut · Heilpraktiker & Osteopath',c:'#06506e'},{n:'Bettina Hylla',r:'Physiotherapie',c:'#f0a431'}];
+$('#tm').innerHTML=team.map(t=>`<div class="p rv"><div class="av" style="background:${t.c}">${t.n.split(' ').map(x=>x[0]).join('')}</div><div class="t"><h3>${t.n}</h3><p>${t.r}</p></div></div>`).join('');
+
+// spine
+const sp=$('#spine');const V=[];const N=19;
+let defs=`<defs><linearGradient id="vg" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfe9f8"/></linearGradient></defs>`;
+let s=defs+`<path id="cord" fill="none" stroke="#f0a431" stroke-width="6" stroke-linecap="round" opacity=".9"/>`;
+for(let i=0;i<N;i++){const t=i/(N-1);const w=46+t*54;const h=18+t*8;s+=`<g class="v"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="url(#vg)" opacity="${.75+t*.25}"/><rect x="${-w*.62}" y="-3" width="${w*1.24}" height="6" rx="3" fill="#ffffff" opacity=".35"/></g>`}
+s+=`<g fill="#fff" font-family="Lexend" font-size="13" font-weight="400" opacity=".85"><text x="300" y="70">HWS</text><text x="312" y="230">BWS</text><text x="300" y="420">LWS</text></g>`;
+sp.innerHTML=s;const vs=[...sp.querySelectorAll('.v')],cord=sp.querySelector('#cord');
+let mx=0,my=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2},{passive:true});
+function spine(time){mx+=(tx-mx)*.06;my+=(ty-my)*.06;const T=time/1000;const pts=[];
+ for(let i=0;i<N;i++){const t=i/(N-1);const y=40+t*480;const k=R.classList.contains('easy')?0:1;const x=200+Math.sin(t*Math.PI*2.1+.6)*38+k*(Math.sin(T*.8+t*4)*4*(1-t*.5)+mx*14*Math.sin(t*Math.PI));const a=Math.cos(t*Math.PI*2.1+.6)*12+k*(mx*10*(1-t)+Math.sin(T+t*3)*3);pts.push([x,y]);vs[i].setAttribute('transform',`translate(${x} ${y}) rotate(${a})`)}
+ cord.setAttribute('d','M'+pts.map(p=>p.join(' ')).join(' L'));
+ if(!RM)requestAnimationFrame(spine)}
+requestAnimationFrame(spine);
+
+// hands rings
+const hd=$('#hands');hd.innerHTML=Array.from({length:14},(_,i)=>`<circle cx="250" cy="250" r="${30+i*15}" stroke-width="${i%3?1.2:2.4}" opacity="${1-i/16}" stroke-dasharray="${i%2?'4 10':'none'}"/>`).join('')+`<image href="logo.png" x="150" y="190" width="200" height="120"/>`;
+const rings=[...hd.querySelectorAll('circle')];
+function spin(time){if(R.classList.contains('easy')){requestAnimationFrame(spin);return}rings.forEach((r,i)=>r.style.transform=`rotate(${time/300*(i%2?1:-1)}deg)`);if(!RM)requestAnimationFrame(spin)}requestAnimationFrame(spin);
+
+
+// map sketch
+$('#map').innerHTML=`<svg viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid slice"><g stroke="#0e5f80" stroke-width="2" fill="none">${Array.from({length:20},(_,i)=>`<path d="M${-100+i*70} 0 Q ${100+i*60} 190 ${-50+i*75} 380"/>`).join('')}</g><path d="M0 250 C 300 200 500 260 700 190 S 1000 120 1200 140" stroke="#ffffff30" stroke-width="18" fill="none"/><path d="M0 250 C 300 200 500 260 700 190 S 1000 120 1200 140" stroke="#ffffff70" stroke-width="2" stroke-dasharray="14 12" fill="none"/><text x="160" y="232" fill="#ffffff90" font-family="Lexend" font-size="16">Hagener Straße</text><g transform="translate(700 190)"><circle r="60" fill="#f0a43122"/><circle r="30" fill="#f0a43144"/><path d="M0 -6 C -22 -40 -30 -56 0 -78 C 30 -56 22 -40 0 -6Z" fill="#f0a431" transform="translate(0 -4)"/><circle cy="-58" r="9" fill="#05374d"/><text x="54" y="-50" fill="#fff" font-family="Lexend" font-weight="800" font-size="26">MediFit Hylla</text><text x="54" y="-22" fill="#a9d6e8" font-family="Lexend" font-size="16">Hagener Straße 21 · Wilnsdorf</text></g></svg>`;
+
+// form
+// Adresse des Versand-Skripts auf dem Webserver der Praxis (send.php). Leer = Vorschau-Modus.
+const FORM_URL='';
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('#days').innerHTML=['Mo','Di','Mi','Do','Fr'].map(d=>`<label><input type="checkbox" name="tage" value="${d}"><span>${d}</span></label>`).join('');
+$('#f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,err=$('#ferr');err.textContent='';
+ const fd=new FormData(f);if(fd.get('website'))return;
+ const d={behandlung:fd.get('behandlung'),rezept:fd.get('rezept'),versicherung:fd.get('vers'),tage:fd.getAll('tage').join(', ')||'egal',zeit:fd.get('zeit'),name:fd.get('name').trim(),telefon:fd.get('telefon').trim(),email:fd.get('email').trim(),nachricht:fd.get('nachricht').trim()};
+ if(!d.name||!d.telefon){err.textContent='Bitte geben Sie Name und Telefonnummer an.';return}
+ if(!/^\S+@\S+\.\S+$/.test(d.email)){err.textContent='Bitte prüfen Sie Ihre E-Mail-Adresse.';return}
+ if(!$('#fc').checked){err.textContent='Bitte bestätigen Sie die Einwilligung zum Datenschutz.';return}
+ const body=`Neue Terminanfrage über die Webseite\n\nBehandlung: ${d.behandlung}\nRezept: ${d.rezept}\nVersicherung: ${d.versicherung}\nWunschtage: ${d.tage}\nTageszeit: ${d.zeit}\n\nName: ${d.name}\nTelefon: ${d.telefon}\nE-Mail: ${d.email}\n\nNachricht:\n${d.nachricht||'–'}`;
+ const subj=`Terminanfrage: ${d.behandlung} – ${d.name}`;
+ let sent=false,preview=!FORM_URL;
+ if(FORM_URL){$('#fsub').disabled=true;$('#fsub').textContent='Wird gesendet …';
+  try{const r=await fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});sent=r.ok}catch(x){sent=false}
+  $('#fsub').disabled=false;$('#fsub').textContent='Terminanfrage senden →'}
+ if(FORM_URL&&!sent){err.innerHTML=`Das Senden hat gerade nicht geklappt. Bitte rufen Sie uns an: 02739 477550 oder schreiben Sie an info@medifit-hylla.de.`;return}
+ f.style.display='none';const dn=$('#done');dn.style.display='block';
+ dn.innerHTML=`<h2>Danke, ${esc(d.name.split(' ')[0])}!</h2><p style="color:var(--mute);font-size:17px">${preview?'<b>Vorschau:</b> Auf der echten Webseite geht diese E-Mail jetzt an die Praxis. So sieht sie aus:':'Ihre Anfrage ist bei uns angekommen. Wir melden uns so schnell wie möglich bei Ihnen.'}</p>
+ ${preview?`<div class="mail"><div class="mh"><span>An: <b>info@medifit-hylla.de</b></span><span>Antwort an: <b>${esc(d.email)}</b></span><span>Betreff: <b>${esc(subj)}</b></span></div><pre>${esc(body)}</pre></div>`:''}
+ <button class="btn or" type="button" id="again" style="margin-top:24px">Neue Anfrage</button>`;
+ $('#again').addEventListener('click',()=>{dn.style.display='none';f.reset();f.style.display=''});
+ dn.scrollIntoView({behavior:'smooth',block:'start'})});
+
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');io.unobserve(en.target)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target,n=+el.dataset.n,d=el.dataset.d?1:0;co.unobserve(el);const t0=performance.now();
+ const step=t=>{const p=Math.min(1,(t-t0)/1400),v=n*(1-(1-p)**3);el.textContent=d?v.toFixed(1).replace('.',','):Math.round(v);if(p<1)requestAnimationFrame(step)};RM?el.textContent=d?n.toFixed(1).replace('.',','):n:requestAnimationFrame(step)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+// ---- settings: Lesehilfe
+const R=document.documentElement;let st={f:0,e:false,a:'erw'};try{Object.assign(st,JSON.parse(localStorage.getItem('mfh')||'{}'))}catch(e){}
+const saveSt=()=>{try{localStorage.setItem('mfh',JSON.stringify(st))}catch(e){}};
+const easy=()=>RM||R.classList.contains('easy');
+function applySt(){R.classList.toggle('fs1',st.f==1);R.classList.toggle('fs2',st.f==2);R.classList.toggle('easy',!!st.e);$('#easy').checked=!!st.e;document.querySelectorAll('#fsz button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==st.f))}
+const panel=$('#a11y'),aa=$('#aa');
+aa.addEventListener('click',()=>{panel.hidden=!panel.hidden;aa.setAttribute('aria-expanded',!panel.hidden)});
+document.addEventListener('click',e=>{if(!panel.hidden&&!e.target.closest('#a11y,#aa')){panel.hidden=true;aa.setAttribute('aria-expanded','false')}});
+$('#fsz').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;st.f=+b.dataset.f;applySt();saveSt()});
+$('#easy').addEventListener('change',e=>{st.e=e.target.checked;applySt();saveSt()});
+const sy=window.speechSynthesis;let talking=false;
+if(!sy)$('#speak').hidden=true;
+$('#speak').addEventListener('click',()=>{try{if(talking){sy.cancel();talking=false;$('#speak').textContent='🔊 Diesen Abschnitt vorlesen';return}
+ const secs=[...document.querySelectorAll('header,section')];let best=secs[0],bv=0;secs.forEach(x=>{const r=x.getBoundingClientRect(),v=Math.min(r.bottom,innerHeight)-Math.max(r.top,0);if(v>bv){bv=v;best=x}});
+ const u=new SpeechSynthesisUtterance(best.innerText.replace(/\s+/g,' ').slice(0,1800));u.lang='de-DE';u.rate=.92;u.onend=()=>{talking=false;$('#speak').textContent='🔊 Diesen Abschnitt vorlesen'};
+ sy.cancel();sy.speak(u);talking=true;$('#speak').textContent='⏹ Vorlesen stoppen'}catch(e){$('#speak').hidden=true}});
+applySt();
+
+// ---- audience switch
+const AUD={
+ kids:{l:'Kinder',h:['Toben.','Turnen.','Wachsen.'],p:'Bei uns wird Therapie zum Spiel: Mit Bobath für Kinder begleiten wir kleine Patientinnen und Patienten in ihrer Entwicklung – mit Geduld, Ideen und viel Bewegung.',c:['kid','spiral'],z:'kinder'},
+ teen:{l:'Teens',h:['Verletzt?','Zurück ins','Spiel.'],p:'Bänderriss beim Sport, Rücken vom Zocken, Nacken vom Handy: Wir bringen dich mit Manueller Therapie und Training am Gerät zurück in Form.',c:['hand','gym','back'],z:'knie'},
+ erw:{l:'Erwachsene',h:['Bewegung.','Ist unser','Handwerk.'],p:'Mit Händen behandeln, mit Füßen wieder fest im Leben stehen. Bei MediFit Hylla verbinden wir Physiotherapie, Neurologie, Kinderbehandlung und Osteopathie unter einem Dach – an der Hagener Straße 21.',c:[],z:'ruecken'},
+ senior:{l:'60 plus',h:['Sicher','gehen.','Frei leben.'],p:'Beweglich bleiben, sicher stehen, selbstständig leben – nach Operationen, bei Arthrose oder neurologischen Erkrankungen. Mit Zeit und Ruhe, Parkplatz direkt an der Praxis und barrierefreiem Zugang. Tipp: Oben rechts unter „Aa“ wird die Schrift größer.',c:['brain','wave','gym'],z:'nerven'}
+};
+$('#aud').innerHTML=Object.entries(AUD).map(([k,a])=>`<button type="button" data-a="${k}" aria-pressed="false">${a.l}</button>`).join('');
+function aud(k,first){const a=AUD[k];st.a=k;saveSt();
+ document.querySelectorAll('#aud button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===k));
+ const h=$('#h1');if(!first){h.classList.add('swap');void h.offsetWidth;}
+ h.querySelectorAll('b').forEach((b,i)=>b.textContent=a.h[i]);h.classList.remove('swap');
+ $('#lead').textContent=a.p;
+ document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hl',a.c.includes(c.dataset.c)));
+}
+$('#aud').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)aud(b.dataset.a)});
+
+
+
+// ---- live status
+// ÖFFNUNGSZEITEN: hier eintragen, z. B. 1:['07:30','19:00'] für Montag (0 = Sonntag … 6 = Samstag).
+// Solange H leer ist, zeigt die Seite „Termine nach Vereinbarung“ statt „geöffnet/geschlossen“.
+const H={1:['08:00','19:00'],2:['08:00','19:00'],3:['08:00','19:00'],4:['08:00','19:00'],5:['08:00','16:00']};
+const DN=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+const mins=t=>{const[a,b]=t.split(':');return +a*60+ +b};
+function berlin(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+ +p.minute}}
+function live(){const{d,m}=berlin(),h=H[d],el=$('#live');
+ if(!Object.keys(H).length){el.className='tag';el.querySelector('span').innerHTML='<b>Termine nach Vereinbarung</b> · 02739 477550';$('#hours').innerHTML='<span style="font-weight:600">Termine nach telefonischer Vereinbarung</span>';return}let open=h&&m>=mins(h[0])&&m<mins(h[1]),txt;
+ if(open)txt=`<b>Jetzt geöffnet</b> · bis ${h[1]} Uhr`;
+ else{let k=1,nd=d,first=h&&m<mins(h[0]);if(first)txt=`<b>Geschlossen</b> · öffnet heute ${h[0]} Uhr`;else{while(!H[nd=(d+k)%7])k++;txt=`<b>Geschlossen</b> · öffnet ${k===1?'morgen':DN[nd]} ${H[nd][0]} Uhr`}}
+ el.className='tag '+(open?'open':'closed');el.querySelector('span').innerHTML=txt;
+ $('#hours').innerHTML=`<div class="hrs">${[1,2,3,4,5,6,0].map(i=>{const t=i===d,c=t?(open?'td now':'td'):'';return `<span class="${c}">${DN[i].slice(0,2)}</span><span class="${c}">${H[i]?H[i].join(' – ')+' Uhr':'geschlossen'}</span>`}).join('')}</div>`}
+live();setInterval(live,30000);
+
+// ---- rezept check
+const RZ={
+ 'KG':{n:'Krankengymnastik',t:'Aktive und passive Übungen für mehr Beweglichkeit, Kraft und Koordination – angepasst an Ihren Befund.',d:[15,25]},
+ 'KG-ZNS':{n:'Krankengymnastik ZNS (Bobath / PNF)',t:'Spezielle Behandlung bei Erkrankungen des zentralen Nervensystems, etwa nach Schlaganfall, bei MS oder Parkinson.',d:[25,35]},
+ 'KG-ZNS-KINDER':{n:'KG-ZNS für Kinder (Bobath)',t:'Neurologische Behandlung für Kinder und Jugendliche – spielerisch und entwicklungsorientiert.',d:[30,45]},
+ 'MT':{n:'Manuelle Therapie',t:'Gezielte Handgriffe an Gelenken und Wirbelsäule, um Blockaden zu lösen und Beweglichkeit zurückzugeben.',d:[15,25]},
+ 'MLD-30':{n:'Manuelle Lymphdrainage, 30 Min.',t:'Sanfte Entstauung, zum Beispiel bei Schwellungen nach Verletzungen oder Operationen.',d:[30,30]},
+ 'MLD-45':{n:'Manuelle Lymphdrainage, 45 Min.',t:'Entstauung größerer Körperregionen, oft mit anschließender Kompression.',d:[45,45]},
+ 'MLD-60':{n:'Manuelle Lymphdrainage, 60 Min.',t:'Ausführliche Entstauung, etwa bei ausgeprägten Lymphödemen.',d:[60,60]},
+ 'KG-GERÄT':{n:'Krankengymnastik am Gerät',t:'Gerätegestütztes Training für Kraft und Stabilität – unter Anleitung, mit bis zu drei Personen gleichzeitig.',d:[60,60]}
+};
+const AL={KG:'KG',KRANKENGYMNASTIK:'KG',KGZNS:'KG-ZNS',ZNS:'KG-ZNS',BOBATH:'KG-ZNS',PNF:'KG-ZNS',KGZNSKINDER:'KG-ZNS-KINDER',KGZNSKI:'KG-ZNS-KINDER',MT:'MT',MANUELLETHERAPIE:'MT',MLD30:'MLD-30',MLD45:'MLD-45',MLD60:'MLD-60',KGG:'KG-GERÄT',KGGERAET:'KG-GERÄT',KGGERAT:'KG-GERÄT',KGGERÄT:'KG-GERÄT'};
+$('#rzc').innerHTML=Object.keys(RZ).map(k=>`<button type="button" data-rz="${k}">${k}</button>`).join('');
+function rz(v){const key=v.toUpperCase().replace(/Ä/g,'AE').replace(/[^A-Z0-9]/g,'');const out=$('#rzout');
+ if(!key){out.innerHTML='';return}
+ const c=AL[key]||AL[key.replace('AE','Ä')];const r=RZ[c];
+ if(!r){const part=Object.keys(AL).find(a=>a.startsWith(key));out.innerHTML=`<div class="res"><p>${part?`Meinten Sie <b>${AL[part]}</b>? Tippen Sie weiter …`:'Dieses Kürzel kennen wir hier noch nicht – rufen Sie kurz an: 02739 477550.'}</p></div>`;return}
+ const avg=(r.d[0]+r.d[1])/2;
+ out.innerHTML=`<div class="res"><h3>${r.n}</h3><p>${r.t}</p><div class="dur"><span>${r.d[0]===r.d[1]?r.d[0]:r.d[0]+'–'+r.d[1]} Min.</span><span class="bar"><i style="width:0"></i></span></div></div>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>out.querySelector('.bar i').style.width=Math.min(100,avg/60*100)+'%'))}
+$('#rzin').addEventListener('input',e=>rz(e.target.value));
+$('#rzc').addEventListener('click',e=>{const b=e.target.closest('[data-rz]');if(!b)return;$('#rzin').value=b.dataset.rz;rz(b.dataset.rz)});
+
+aud(st.a in AUD?st.a:'erw',true);
+
+// ---- footprints
+const trail=$('#trail');let steps=[];
+function lay(){const H2=document.documentElement.scrollHeight;trail.style.height=H2+'px';let html='';const n=Math.floor((H2-900)/150);
+ for(let i=0;i<n;i++){const y=820+i*130,L=i%2===1,x=L?32:8,r=L?-6:6;html+=`<img src="foot.png" class="${L?'lf':'rf'}" style="top:${y}px;left:${x}px;rotate:${180+r}deg" alt="">`}
+ trail.innerHTML=html;steps=[...trail.children];walk()}
+function walk(){const lim=scrollY+innerHeight*.8;steps.forEach(s=>s.classList.toggle('on',s.offsetTop<lim))}
+addEventListener('scroll',walk,{passive:true});addEventListener('resize',lay);addEventListener('load',lay);setTimeout(lay,600);
+// ---- hand guide
+const tips={
+ start:['Hallo! Ich bin die Hand von MediFit. Oben können Sie wählen, für wen Sie suchen – Kinder, Teens, Erwachsene oder 60 plus.','Zu den Leistungen','#leistungen'],
+ leistungen:['„Zulassung“ heißt: Diese Spezialtherapie dürfen wir auf Kassenrezept abrechnen.','Zum Rezept-Check','#rezept'],
+ rezept:['Einfach das Kürzel vom Rezept eintippen, zum Beispiel MLD 45.','Termin anfragen','#termin'],
+ osteopathie:['Osteopathie wird nur mit den Händen gemacht. Mein Lieblingsthema.','Termin anfragen','#termin'],
+ team:['Das sind die Hände hinter MediFit.','Termin anfragen','#termin'],
+ kontakt:['Am schnellsten geht’s per Telefon: 02739 477550.','Jetzt anrufen','tel:02739477550'],
+ termin:['Drei kurze Schritte – dann landet Ihre Anfrage direkt bei uns.','Okay','#termin'],
+ impressum:['Fragen? Rufen Sie uns an.','Zum Kontakt','#kontakt'],datenschutz:['Fragen? Rufen Sie uns an.','Zum Kontakt','#kontakt']
+};
+const bub=$('#bub'),gb=$('#gbtn');let cur='',hideT;
+function say(k){const t=tips[k];if(!t)return;cur=k;$('#btx').textContent=t[0];$('#bgo').textContent=t[1];bub.classList.remove('hide');gb.classList.remove('wave');void gb.offsetWidth;gb.classList.add('wave');clearTimeout(hideT);hideT=setTimeout(()=>bub.classList.add('hide'),innerWidth>700?6500:4000)}
+$('#bgo').addEventListener('click',()=>{const h=tips[cur][2];if(h.startsWith('tel:'))location.href=h;else if(h!==location.hash)location.hash=h;bub.classList.add('hide')});
+gb.addEventListener('click',()=>{if(bub.classList.contains('hide'))say(cur||'start');else bub.classList.add('hide')});
+
+// ---- Seiten (Router)
+const PG={
+ start:{t:'MediFit Hylla – Physiotherapie & Osteopathie in Wilnsdorf'},
+ leistungen:{t:'Leistungen',s:'Acht Therapien unter einem Dach – sechs davon mit Kassen-Spezialzulassung.'},
+ rezept:{t:'Rezept-Check',s:'Was steht da eigentlich auf meiner Verordnung? Hier wird es verständlich.'},
+ osteopathie:{t:'Osteopathie',s:'Ganzheitliche Behandlung mit den Händen – bei Sven Hylla, Heilpraktiker.'},
+ team:{t:'Team',s:'Die Menschen und Hände hinter MediFit Hylla.'},
+ kontakt:{t:'Kontakt',s:'Hagener Straße 21 in Wilnsdorf – mit Parkplatz und barrierefreiem Zugang.'},
+ termin:{t:'Termin anfragen',s:'In drei kurzen Schritten. Ihre Anfrage kommt direkt per E-Mail bei uns an.'},
+ impressum:{t:'Impressum',s:'Angaben gemäß § 5 DDG.'},
+ datenschutz:{t:'Datenschutz',s:'Wie wir mit Ihren Daten umgehen.'}
+};
+const LEGAL={
+ impressum:`<h2>Angaben gemäß § 5 DDG</h2><p>MediFit Hylla GbR<br>Physiotherapie &amp; Osteopathie<br>Hagener Straße 21<br>57234 Wilnsdorf</p>
+<p><b>Vertreten durch die Gesellschafter:</b><br>Sven Hylla und Wilhelm Hylla</p>
+<h2>Kontakt</h2><p>Telefon: 02739 477550<br>Fax: 02739 477551<br>E-Mail: info@medifit-hylla.de</p>
+<h2>Berufsrechtliche Angaben</h2><p>Gesetzliche Berufsbezeichnungen: Physiotherapeutin / Physiotherapeut, verliehen in der Bundesrepublik Deutschland. Heilpraktiker (Erlaubnis nach dem Heilpraktikergesetz).</p>
+<p>Berufsrechtliche Regelungen: Masseur- und Physiotherapeutengesetz (MPhG) mit Ausbildungs- und Prüfungsverordnung; Gesetz über die berufsmäßige Ausübung der Heilkunde ohne Bestallung (Heilpraktikergesetz) mit Durchführungsverordnung. Die Gesetze sind abrufbar unter www.gesetze-im-internet.de.</p>
+<p>Zuständige Aufsichtsbehörde: Gesundheitsamt des Kreises Siegen-Wittgenstein.</p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Die Gesellschafter der MediFit Hylla GbR, Anschrift wie oben.</p>
+<h2>Verbraucherstreitbeilegung</h2><p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h2>Haftung für Inhalte und Links</h2><p>Die Inhalte dieser Seiten wurden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität können wir keine Gewähr übernehmen. Die Informationen ersetzen keine ärztliche oder therapeutische Beratung. Für Inhalte externer Webseiten, auf die wir verlinken, sind ausschließlich deren Betreiber verantwortlich.</p>
+<h2>Gestaltung</h2><p>Logo und Bildmarke: MediFit Hylla GbR. Schriftart Lexend (SIL Open Font License), lokal eingebunden.</p>`,
+ datenschutz:`<h2>1. Verantwortlicher</h2><p>MediFit Hylla GbR, Hagener Straße 21, 57234 Wilnsdorf<br>Telefon 02739 477550 · E-Mail info@medifit-hylla.de</p>
+<h2>2. Das Wichtigste vorab</h2><p>Diese Webseite setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und lädt keine Inhalte von fremden Servern. Auch die Schriftart ist auf unserem eigenen Server gespeichert.</p>
+<h2>3. Aufruf der Webseite (Server-Logdateien)</h2><p>Beim Aufruf speichert der Server unseres Hosting-Anbieters automatisch technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem sowie die zuvor besuchte Seite. Das ist nötig, um die Webseite sicher und stabil auszuliefern (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden nicht mit anderen Daten zusammengeführt und nach spätestens 14 Tagen gelöscht, sofern sie nicht zur Aufklärung eines Sicherheitsvorfalls benötigt werden. Mit dem Hosting-Anbieter besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO).</p>
+<h2>4. Online-Terminanfrage</h2><p>Wenn Sie das Formular „Termin anfragen“ nutzen, verarbeiten wir die Angaben, die Sie dort machen: gewünschte Behandlung, Angaben zu Rezept und Versicherung, Wunschtage und Tageszeit, Name, Telefonnummer, E-Mail-Adresse und Ihre Nachricht. Diese Angaben können Gesundheitsdaten enthalten.</p>
+<p><b>Zweck:</b> Bearbeitung Ihrer Anfrage und Vereinbarung eines Termins.<br><b>Rechtsgrundlage:</b> Ihre ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO) sowie die Anbahnung eines Behandlungsvertrags (Art. 6 Abs. 1 lit. b DSGVO). Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, zum Beispiel per E-Mail oder Telefon.<br><b>Übermittlung:</b> Die Angaben werden über eine verschlüsselte Verbindung an unseren eigenen Webserver geschickt und von dort als E-Mail an unser Praxispostfach zugestellt. Eine Weitergabe an Dritte findet nicht statt.<br><b>Speicherdauer:</b> Kommt kein Behandlungsvertrag zustande, löschen wir die Anfrage spätestens nach sechs Monaten. Wird aus der Anfrage eine Behandlung, gelten die gesetzlichen Aufbewahrungsfristen für Patientenunterlagen (§ 630f BGB: zehn Jahre).</p>
+<h2>5. Kontakt per E-Mail oder Telefon</h2><p>Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihr Anliegen zu bearbeiten (Art. 6 Abs. 1 lit. b DSGVO; bei Gesundheitsangaben Art. 9 Abs. 2 lit. h DSGVO). Bitte beachten Sie: Normale E-Mails sind auf dem Transportweg nicht immer vollständig verschlüsselt.</p>
+<h2>6. Einstellungen im Browser</h2><p>Wenn Sie die Lesehilfe (Schriftgröße, Einfach-Modus) oder den Altersgruppen-Schalter nutzen, speichert die Webseite Ihre Auswahl im lokalen Speicher Ihres Browsers. Diese Daten verlassen Ihr Gerät nicht und werden nicht an uns übertragen. Die Speicherung ist für die von Ihnen gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können sie jederzeit über die Einstellungen Ihres Browsers löschen.</p>
+<h2>7. Vorlesefunktion</h2><p>Die Vorlesefunktion nutzt die Sprachausgabe Ihres Browsers bzw. Betriebssystems. Wir erhalten dabei keine Daten. Je nach Gerät und Einstellung kann Ihr Browser- oder Systemanbieter die Sprachausgabe über eigene Server erzeugen; das richtet sich nach dessen Datenschutzbestimmungen.</p>
+<h2>8. Ihre Rechte</h2><p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21) sowie das Recht, eine Einwilligung jederzeit zu widerrufen (Art. 7 Abs. 3). Wenden Sie sich dazu einfach an uns.</p>
+<p>Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW).</p>
+<h2>9. Pflicht zur Bereitstellung</h2><p>Die Angaben im Terminformular sind freiwillig. Ohne Name, Telefonnummer und E-Mail-Adresse können wir Ihre Anfrage allerdings nicht bearbeiten. Sie können uns jederzeit auch telefonisch erreichen.</p>
+<p style="margin-top:30px">Stand: Dezember 2026</p>`
+};
+function route(){let p=location.hash.slice(1)||'start';if(!PG[p])p='start';
+ document.querySelectorAll('[data-p]').forEach(el=>el.hidden=!el.dataset.p.split(' ').includes(p));
+ document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('act',a.dataset.nav===p));
+ if(p!=='start'){$('#pht').textContent=PG[p].t;$('#phb').textContent=PG[p].t;$('#phs').textContent=PG[p].s;$('#phi').src=p==='termin'||p==='kontakt'?'foot.png':'hand.png'}
+ if(LEGAL[p])$('#legaltx').innerHTML=LEGAL[p];
+ document.title=p==='start'?PG.start.t:PG[p].t+' – MediFit Hylla';
+ scrollTo(0,0);cur=p;bub.classList.add('hide');panel.hidden=true;setTimeout(lay,50)}
+addEventListener('hashchange',route);route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
